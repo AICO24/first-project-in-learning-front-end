@@ -1,0 +1,23 @@
+body{
+    background-color: #e0f7fa;
+    font-family: 'Verdana', sans-serif;
+    text-align: center;
+}
+
+h1{
+    color: #3c7250;
+}
+
+button{
+    background-color : #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    text-align: center;
+    text-decoration: none;
+    display: inline-block;
+    font-size: 16px;
+    margin: 10px 2px;
+    cursor: pointer;
+    border-radius: 12px;
+}
